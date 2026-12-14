@@ -1,0 +1,23 @@
+experiment,algorithm,fitness,rest_violations,balance_violations,seconds
+default,Genetic Algorithm,0.0465,3.3333,0.0,5.4638
+default,Memetic Algorithm,0.697,0.3333,0.0,20.5564
+roulette,Genetic Algorithm,0.0321,3.3333,0.0,5.8103
+roulette,Memetic Algorithm,0.3651,1.3333,0.0,21.0283
+uniform crossover,Genetic Algorithm,0.045,3.3333,0.0,5.9564
+uniform crossover,Memetic Algorithm,0.3939,0.6667,0.0,21.6311
+swap only,Genetic Algorithm,0.0321,3.3333,0.0,5.7296
+swap only,Memetic Algorithm,0.3795,1.0,0.0,21.0626
+move only,Genetic Algorithm,0.0279,4.3333,0.0,5.3717
+move only,Memetic Algorithm,0.697,0.3333,0.0,20.377
+mu+lambda,Genetic Algorithm,0.0492,2.6667,0.0,6.4806
+mu+lambda,Memetic Algorithm,0.0765,1.3333,0.0,20.6443
+no elitism,Genetic Algorithm,0.0415,4.3333,0.0,5.0551
+no elitism,Memetic Algorithm,0.3939,0.6667,0.0,20.543
+no local search,Genetic Algorithm,0.0465,3.3333,0.0,5.4077
+no local search,Memetic Algorithm,0.0305,3.6667,0.0,6.6127
+more local search,Genetic Algorithm,0.0465,3.3333,0.0,5.4405
+more local search,Memetic Algorithm,0.697,0.3333,0.0,43.3637
+population 10,Genetic Algorithm,0.0177,6.0,0.0,2.4118
+population 10,Memetic Algorithm,0.0569,2.0,0.0,10.4012
+population 40,Genetic Algorithm,0.0534,2.3333,0.3333,11.5262
+population 40,Memetic Algorithm,0.3744,1.3333,0.0,42.0516
